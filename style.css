@@ -1,0 +1,23 @@
+body {
+  background-image: url("https://wallpapers.com/images/hd/street-light-wd57q58oo5j6p3lg.jpg");
+  font-family: 'Times New Roman', Times, serif;
+}
+.h1 {
+  text-align: center;
+  color: white;
+}
+.container {
+  text-align: center;
+  margin-top: 50px;
+}
+.switches button {
+  margin: 50px;
+  padding: 10px 20px;
+  font-size: 17px;
+  font-style: oblique;
+  cursor: pointer;
+}
+.switches button:hover {
+  background-color: rgba(225, 225, 225, alpha);
+  color: black;
+}
